@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=190&section=header&text=Rayan%20Khan&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=19" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=190&section=header&text=Rayan%20Khan&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%2B%20Odoo%20ERP%20Implementer&descAlignY=58&descSize=19" width="100%" alt="Rayan Khan · Full-stack developer and Odoo ERP implementer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=860&lines=Building+product-focused+web+applications;Next.js+%7C+TypeScript+%7C+Python+%7C+Prisma;From+polished+interfaces+to+full-stack+workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=860&lines=Building+full-stack+web+applications;Implementing+Odoo+ERP;Connecting+web+apps+with+business+systems" alt="Web applications, Odoo ERP implementation and integrations" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20Development-6D28D9?style=for-the-badge&logo=code&logoColor=white" alt="Focus: Full-Stack Web Development" />
-  <img src="https://img.shields.io/badge/Currently%20Building-Next.js%20%7C%20Python%20%7C%20Product%20Apps-4338CA?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Currently building with Next.js and Python" />
+  <img src="https://img.shields.io/badge/Full--Stack-Next.js%20%7C%20Python-6D28D9?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Full-stack development with Next.js and Python" />
+  <img src="https://img.shields.io/badge/Odoo-ERP%20Implementation-4338CA?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo ERP implementation" />
   <img src="https://img.shields.io/badge/Location-Pakistan-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pakistan" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/rayankhan2003">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://rayankhan-dev.vercel.app/?utm_campaign=referral">
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/rayankhanwebdev">
     <img src="https://img.shields.io/badge/LinkedIn-312E81?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -22,26 +22,26 @@
   <a href="mailto:rayan4khan1@gmail.com">
     <img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://scan2-help.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Project-Scan2Help-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Scan2Help live project" />
+  <a href="https://rayankhan-dev.vercel.app/?utm_campaign=referral#contact">
+    <img src="https://img.shields.io/badge/Discuss%20a%20project-4F46E5?style=for-the-badge&logo=maildotru&logoColor=white" alt="Discuss a project" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rayankhan2003&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile views" />
   <a href="https://github.com/rayankhan2003?tab=followers"><img src="https://img.shields.io/github/followers/rayankhan2003?label=Followers&style=flat-square&color=7C3AED" alt="GitHub followers" /></a>
-  <a href="https://github.com/rayankhan2003?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-19-4338CA?style=flat-square&logo=github&logoColor=white" alt="19 public repositories" /></a>
+  <a href="https://github.com/rayankhan2003?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-4338CA?style=flat-square&logo=github&logoColor=white" alt="Public repositories" /></a>
 </p>
 
 ---
 
 ## About
 
-I am a **full-stack web developer** from Pakistan, growing from strong frontend foundations into product-focused application development. My recent work spans **Next.js, TypeScript, React, Tailwind CSS, Python, Flask, Prisma, and PostgreSQL** - with an emphasis on building practical workflows rather than only static interfaces.
+I'm Rayan, a **full-stack developer and Odoo ERP implementer** based in Pakistan. At Strings Technologies, I lead a team of four on a full ERP implementation and build alongside the team.
 
-I enjoy turning an idea into a clear, responsive experience, then connecting it to the APIs, database, authentication, document, QR, email, or data-handling logic it needs to become useful.
+On the web, I build applications with Next.js, TypeScript, Python and PostgreSQL. My work ranges from a calculator that helps students plan for medical admissions to QR stickers that let someone reach an emergency contact without installing an app.
 
-**Open to:** junior frontend or full-stack roles, practical collaborations, and projects where I can ship useful features and keep learning fast.
+In Odoo, I help teams connect sales, purchasing, inventory and point of sale. I configure workflows, develop custom modules and integrate Odoo with other applications.
 
 ---
 
@@ -71,98 +71,78 @@ I enjoy turning an idea into a clear, responsive experience, then connecting it 
 
 ## Current Engineering Focus
 
-| Domain | Current Level | What I am Working On |
-|---|---:|---|
-| Full-stack web applications | Hands-on | Building with Next.js, React, TypeScript, Prisma, PostgreSQL, and Tailwind CSS. |
-| Dashboard & API integrations | Hands-on | Developing Python/Flask dashboard flows and connecting application interfaces with external data sources. |
-| Document & QR workflows | Hands-on | Exploring practical product features around PDFs, QR codes, email, CSV input, and file exports. |
-| Python foundations | Learning | Strengthening Python through current coursework and project development. |
-| Product engineering | Growing | Improving the path from a polished frontend to a complete, deployable user workflow. |
+| Area | Engineering question |
+|---|---|
+| Web applications | How can a customer safely retry checkout when the confirmation never arrives? |
+| Odoo implementation | Where does standard configuration cover the workflow, and where would a custom module earn its cost? |
+| Data migration | How can the same product file run twice without creating duplicate records? |
 
 ---
 
 ## Featured Projects
 
 <details open>
-<summary><b>Scan2Help</b> - deployed full-stack Next.js application</summary>
+<summary><b>Path2Med PK</b> · MDCAT practice and admissions planning</summary>
 <br />
 
-A modern TypeScript application that brings together a web interface, database layer, and document-oriented workflow features. The project is deployed and organized as a full-stack Next.js codebase rather than a frontend-only demo.
+I founded and built Path2Med PK. Students can take timed practice tests and work backwards from a target admission aggregate to the MDCAT score they need.
 
 | Area | Details |
 |---|---|
-| Stack | Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL |
-| Product Capabilities | QR code generation, PDF tooling, email delivery, CSV parsing, and archive generation |
-| Architecture | Structured with `app`, `components`, `services`, and `prisma` layers |
-| Deployment | Vercel |
-| Impact | Demonstrates a move from UI-only projects into practical full-stack workflows |
-| Repository | [View on GitHub](https://github.com/rayankhan2003/Scan2Help) |
+| Stack | Next.js, PostgreSQL |
+| Case study | [How the admissions calculator works](https://rayankhan-dev.vercel.app/projects/path2med?utm_campaign=referral) |
 
 </details>
 
 <details>
-<summary><b>Chatify</b> - full-stack chat application</summary>
+<summary><b>SafeQR (Scan2Help)</b> · QR emergency contacts</summary>
 <br />
 
-A JavaScript project structured with separate frontend and backend directories, demonstrating hands-on experience with a multi-part application codebase.
+A bystander can scan a sticker and call an emergency contact in English or Urdu without an account. Only the owner can activate the sticker or edit its details.
 
 | Area | Details |
 |---|---|
-| Stack | JavaScript, HTML, CSS |
-| Architecture | Separate frontend and backend project areas |
-| Focus | Full-stack app structure and client-server development practice |
-| Repository | [View on GitHub](https://github.com/rayankhan2003/chatify) |
+| Stack | Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL |
+| Order handling | Payment approval and QR generation run in a single database transaction so two approvals cannot create two batches. |
+| Case study | [How SafeQR handles payment approval and sticker activation](https://rayankhan-dev.vercel.app/projects/scan2help?utm_campaign=referral) |
 
 </details>
 
 <details>
-<summary><b>Project Runner Landing</b> - TypeScript web experience</summary>
+<summary><b>Chatify</b> · full-stack chat application</summary>
 <br />
 
-A recent TypeScript project focused on creating a clean web presence and strengthening frontend implementation skills.
+A chat application with separate JavaScript client and server code.
+
+[View Chatify on GitHub](https://github.com/rayankhan2003/chatify)
+
+</details>
+
+<details>
+<summary><b>Project Runner</b> · construction platform website</summary>
+<br />
+
+I built the responsive website for a construction platform. It shows how site teams request materials, track deliveries and coordinate work across locations.
 
 | Area | Details |
 |---|---|
-| Stack | TypeScript, HTML, CSS |
-| Focus | Responsive interface development and polished landing-page implementation |
+| Stack | React, TypeScript, Vite |
+| Case study | [Project Runner on desktop and mobile](https://rayankhan-dev.vercel.app/projects/project-runner?utm_campaign=referral) |
 | Repository | [View on GitHub](https://github.com/rayankhan2003/project-runner-landing) |
 
 </details>
 
----
-
-## Experience
-
-### Independent Project Development
-**2024 - Present**
-
-- Building and maintaining portfolio projects across frontend, full-stack, dashboard, and document-oriented web workflows.
-- Expanding from JavaScript and React into TypeScript, Next.js, Python/Flask, database-backed applications, and deployment.
-- Practicing real-world project organization with separate application layers, reusable services, database tooling, and Git-based workflows.
-
-`React` `Next.js` `TypeScript` `Tailwind CSS` `Python` `Flask` `Prisma` `PostgreSQL` `Git`
+[View all projects](https://rayankhan-dev.vercel.app/projects?utm_campaign=referral)
 
 ---
 
-## Portfolio Snapshot
+## Interactive Guides
 
-| Area | Evidence |
+| Guide | Try it |
 |---|---|
-| Consistent project building | Public portfolio includes 19 repositories spanning JavaScript, TypeScript, Python, and HTML projects. |
-| Full-stack progression | Recent work includes Next.js, Prisma, PostgreSQL, Python/Flask, API clients, and deployed applications. |
-| Product-minded development | Current projects include QR, PDF, email, CSV, dashboard, and data-integration workflows. |
-| GitHub profile achievements | Pull Shark and YOLO achievements are visible on the profile. |
-
----
-
-## Learning & Development
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-Hands--on-312E81?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js hands-on" />
-  <img src="https://img.shields.io/badge/Prisma%20%26%20PostgreSQL-Hands--on-4338CA?style=for-the-badge&logo=postgresql&logoColor=white" alt="Prisma and PostgreSQL hands-on" />
-  <img src="https://img.shields.io/badge/Python-Actively%20Learning-6D28D9?style=for-the-badge&logo=python&logoColor=white" alt="Python actively learning" />
-  <img src="https://img.shields.io/badge/Product%20Workflows-Exploring-7C3AED?style=for-the-badge&logo=lightning&logoColor=white" alt="Product workflows exploring" />
-</p>
+| [Prevent duplicate orders at checkout](https://rayankhan-dev.vercel.app/blog/prevent-duplicate-orders-checkout?utm_campaign=referral) | Lose the order confirmation, retry checkout, then make a second purchase on purpose. |
+| [Import products into Odoo](https://rayankhan-dev.vercel.app/blog/odoo-product-import-without-duplicates?utm_campaign=referral) | Use two sample CSVs to update an existing product without creating a duplicate. |
+| [When is an Odoo customization worth it?](https://rayankhan-dev.vercel.app/blog/when-to-customize-odoo?utm_campaign=referral) | Change the number of quotes per month and see how long a custom module takes to pay for itself. |
 
 ---
 
@@ -181,11 +161,9 @@ A recent TypeScript project focused on creating a clean web presence and strengt
 
 ## GitHub Analytics
 
-
+<p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=rayankhan2003&theme=tokyonight&hide_border=true" alt="Rayan Khan contribution streak" />
 </p>
-
-
 
 ---
 
@@ -205,28 +183,6 @@ A recent TypeScript project focused on creating a clean web presence and strengt
 
 ---
 
-## Current Focus
-
-```yaml
-learning:
-  - Python and backend development fundamentals
-  - Reliable full-stack architecture with Next.js and Prisma
-
-building:
-  - Product-focused web applications
-  - Dashboard, document, QR, and data-handling workflows
-
-exploring:
-  - API integrations and database-backed features
-  - Better deployment, code organization, and security practices
-
-open_to:
-  - Junior frontend and full-stack opportunities
-  - Practical collaborations and open-source contributions
-```
-
----
-
 ## Connect
 
 <p>
@@ -237,7 +193,7 @@ open_to:
 
 ---
 
-<p align="center"><i>Building useful web products, one thoughtful feature at a time.</i></p>
+<p align="center"><i>Full-stack development · Odoo ERP implementation · Pakistan</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=120&section=footer" width="100%" />
